@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1052645102408",
+    "project_id": "csp-app-306d1",
+    "storage_bucket": "csp-app-306d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1052645102408:android:223012361cef4e5299d97d",
+        "android_client_info": {
+          "package_name": "com.example.csp_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBd0EVIyPdN9PlStU-7GAobZ_2_dAgIzxc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
